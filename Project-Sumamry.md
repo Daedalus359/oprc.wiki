@@ -1,0 +1,1 @@
+oprc, or "Online Planning for Robotic Coverage," is a reinforcement learning agent designed to control an ensemble of drones as they perform coverage of a search space. It is closely linked to the oprc_env repository, in which the environment and other reinforcement learning tooling are provided.
